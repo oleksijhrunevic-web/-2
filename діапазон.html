@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Діапазон</title>
+</head>
+<body>
+  <script>
+    let start = Number(prompt("Введіть початок діапазону:"));
+    let end = Number(prompt("Введіть кінець діапазону:"));
+
+    if (start >= end) {
+      let temp = start;
+      start = end;
+      end = temp;
+    }
+
+    let sum = 0;
+    let product = 1;
+    let text = "";
+
+    for (let i = start; i <= end; i++) {
+      text += i + " ";
+      sum += i;
+      product *= i;
+    }
+
+    document.write("Діапазон: " + text + "<br>");
+    document.write("Сума: " + sum + "<br>");
+    document.write("Добуток: " + product);
+  </script>
+</body>
+</html>
